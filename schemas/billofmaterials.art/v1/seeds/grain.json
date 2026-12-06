@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://billofmaterials.art/schemas/v1/seeds/grain.json",
-  "title": "billofmaterials - Coffee grains",
+  "title": "billofmaterials/seeds - Coffee grains",
   "description": "Schema for B.O.M. Coffee Grain Instance with flattened per-basket and per-profile constraints (single or double basket only) and full hover descriptions",
   "type": "object",
   "required": [
@@ -78,13 +78,7 @@
       "description": "Drying process",
       "items": {
         "type": "string",
-        "enum": [
-          "anaérobie",
-          "hybride",
-          "lavé",
-          "naturel",
-          "white honey"
-        ]
+        "enum": ["anaérobie", "hybride", "lavé", "naturel", "white honey"]
       }
     },
     "description": {
@@ -170,12 +164,7 @@
       "properties": {
         "regular": {
           "type": "object",
-          "required": [
-            "grind",
-            "weight",
-            "cup",
-            "time"
-          ],
+          "required": ["grind", "weight", "cup", "time"],
           "description": "Single regular espresso",
           "properties": {
             "grind": {
@@ -211,12 +200,7 @@
         },
         "lungo": {
           "type": "object",
-          "required": [
-            "grind",
-            "weight",
-            "cup",
-            "time"
-          ],
+          "required": ["grind", "weight", "cup", "time"],
           "description": "Single basket lungo profile",
           "properties": {
             "grind": {
@@ -252,13 +236,7 @@
         },
         "cappuccino": {
           "type": "object",
-          "required": [
-            "grind",
-            "weight",
-            "cup",
-            "time",
-            "milk"
-          ],
+          "required": ["grind", "weight", "cup", "time", "milk"],
           "description": "Single basket cappuccino profile",
           "properties": {
             "grind": {
@@ -301,13 +279,7 @@
         },
         "latte_lungo": {
           "type": "object",
-          "required": [
-            "grind",
-            "weight",
-            "time",
-            "cup",
-            "milk"
-          ],
+          "required": ["grind", "weight", "time", "cup", "milk"],
           "description": "Single basket latte lungo profile",
           "properties": {
             "grind": {
@@ -358,12 +330,7 @@
       "properties": {
         "expresso": {
           "type": "object",
-          "required": [
-            "grind",
-            "weight",
-            "time",
-            "cup"
-          ],
+          "required": ["grind", "weight", "time", "cup"],
           "description": "Double basket espresso profile",
           "properties": {
             "grind": {
@@ -399,12 +366,7 @@
         },
         "lungo": {
           "type": "object",
-          "required": [
-            "grind",
-            "weight",
-            "time",
-            "cup"
-          ],
+          "required": ["grind", "weight", "time", "cup"],
           "description": "Double basket lungo profile",
           "properties": {
             "grind": {
@@ -440,13 +402,7 @@
         },
         "cappuccino": {
           "type": "object",
-          "required": [
-            "grind",
-            "weight",
-            "time",
-            "cup",
-            "milk"
-          ],
+          "required": ["grind", "weight", "time", "cup", "milk"],
           "description": "Double basket cappuccino profile",
           "properties": {
             "grind": {
@@ -489,13 +445,7 @@
         },
         "latte_lungo": {
           "type": "object",
-          "required": [
-            "grind",
-            "weight",
-            "time",
-            "cup",
-            "milk"
-          ],
+          "required": ["grind", "weight", "time", "cup", "milk"],
           "description": "Double basket latte lungo profile",
           "properties": {
             "grind": {
@@ -569,13 +519,7 @@
     "eventBuy": {
       "description": "Purchase event",
       "type": "object",
-      "required": [
-        "date",
-        "kind",
-        "source",
-        "price",
-        "quantity"
-      ],
+      "required": ["date", "kind", "source", "price", "quantity"],
       "properties": {
         "date": {
           "default": "2026-12-31",
@@ -614,11 +558,7 @@
     "eventRoast": {
       "description": "Roast event",
       "type": "object",
-      "required": [
-        "date",
-        "kind",
-        "source"
-      ],
+      "required": ["date", "kind", "source"],
       "properties": {
         "date": {
           "default": "2026-12-31",
@@ -644,10 +584,7 @@
     "eventOpen": {
       "description": "Open event",
       "type": "object",
-      "required": [
-        "date",
-        "kind"
-      ],
+      "required": ["date", "kind"],
       "properties": {
         "date": {
           "default": "2026-12-31",
@@ -669,11 +606,7 @@
     "eventEnd": {
       "description": "End event",
       "type": "object",
-      "required": [
-        "date",
-        "kind",
-        "notes"
-      ],
+      "required": ["date", "kind", "notes"],
       "properties": {
         "date": {
           "default": "2026-12-31",
@@ -695,12 +628,7 @@
     "eventCup": {
       "description": "Cup tasting event",
       "type": "object",
-      "required": [
-        "date",
-        "kind",
-        "settings",
-        "notes"
-      ],
+      "required": ["date", "kind", "settings", "notes"],
       "properties": {
         "date": {
           "default": "2026-12-31",
@@ -714,9 +642,7 @@
         },
         "settings": {
           "type": "object",
-          "required": [
-            "expresso"
-          ],
+          "required": ["expresso"],
           "description": "Settings used during tasting",
           "properties": {
             "expresso": {

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://billofmaterials.art/schemas/v1/games/romlibrary.json",
-  "title": "billofmaterials - Games ROM Library",
+  "title": "billofmaterials/games - ROM Library",
   "description": "Schema for B.O.M. Games ROM Libraries: where the ROMs come from and go, and the default options of its romsets",
   "type": "object",
   "required": [
@@ -132,11 +132,7 @@
       "description": "Options shared by the library defaults, a romset and a DAT; a more specific level overrides a broader one, lists replace",
       "properties": {
         "mode": {
-          "enum": [
-            "hardlink",
-            "symlink",
-            "copy"
-          ],
+          "enum": ["hardlink", "symlink", "copy"],
           "description": "How files reach the library: hardlink or symlink (igir link) or copy"
         },
         "preferRegion": {

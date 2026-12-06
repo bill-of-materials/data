@@ -1,16 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://billofmaterials.art/schemas/v1/eurorack/module.json",
-  "title": "billofmaterials - Eurorack Module Instance",
+  "title": "billofmaterials/eurorack - Module Instance",
   "description": "Schema for B.O.M. Eurorack Module Instances",
   "type": "object",
-  "required": [
-    "apiVersion",
-    "kind",
-    "modulespec",
-    "aspect",
-    "events"
-  ],
+  "required": ["apiVersion", "kind", "modulespec", "aspect", "events"],
   "properties": {
     "apiVersion": {
       "type": "string",
@@ -33,18 +27,12 @@
     "aspect": {
       "type": "object",
       "description": "Visual attributes of the module",
-      "required": [
-        "color"
-      ],
+      "required": ["color"],
       "properties": {
         "color": {
           "type": "string",
           "description": "Faceplate color",
-          "enum": [
-            "black",
-            "white",
-            "wood"
-          ]
+          "enum": ["black", "white", "wood"]
         }
       },
       "additionalProperties": false
@@ -57,13 +45,7 @@
           {
             "description": "Purchase event",
             "type": "object",
-            "required": [
-              "date",
-              "kind",
-              "source",
-              "destination",
-              "price"
-            ],
+            "required": ["date", "kind", "source", "destination", "price"],
             "properties": {
               "date": {
                 "type": "string",
@@ -91,12 +73,7 @@
           {
             "description": "Movement event",
             "type": "object",
-            "required": [
-              "date",
-              "kind",
-              "source",
-              "destination"
-            ],
+            "required": ["date", "kind", "source", "destination"],
             "properties": {
               "date": {
                 "type": "string",
@@ -150,11 +127,7 @@
           {
             "description": "Failure event",
             "type": "object",
-            "required": [
-              "date",
-              "kind",
-              "failure_notes"
-            ],
+            "required": ["date", "kind", "failure_notes"],
             "properties": {
               "date": {
                 "type": "string",
@@ -172,13 +145,7 @@
           {
             "description": "Trade-in event",
             "type": "object",
-            "required": [
-              "date",
-              "kind",
-              "source",
-              "destination",
-              "trade_with"
-            ],
+            "required": ["date", "kind", "source", "destination", "trade_with"],
             "properties": {
               "date": {
                 "type": "string",
@@ -202,13 +169,7 @@
           {
             "description": "Trade-out event",
             "type": "object",
-            "required": [
-              "date",
-              "kind",
-              "source",
-              "destination",
-              "trade_with"
-            ],
+            "required": ["date", "kind", "source", "destination", "trade_with"],
             "properties": {
               "date": {
                 "type": "string",
@@ -232,13 +193,7 @@
           {
             "description": "Sell event",
             "type": "object",
-            "required": [
-              "date",
-              "kind",
-              "source",
-              "destination",
-              "price"
-            ],
+            "required": ["date", "kind", "source", "destination", "price"],
             "properties": {
               "date": {
                 "type": "string",
@@ -262,12 +217,7 @@
           {
             "description": "Lend-out event",
             "type": "object",
-            "required": [
-              "date",
-              "kind",
-              "source",
-              "destination"
-            ],
+            "required": ["date", "kind", "source", "destination"],
             "properties": {
               "date": {
                 "type": "string",
@@ -288,12 +238,7 @@
           {
             "description": "Lend-in event",
             "type": "object",
-            "required": [
-              "date",
-              "kind",
-              "source",
-              "destination"
-            ],
+            "required": ["date", "kind", "source", "destination"],
             "properties": {
               "date": {
                 "type": "string",

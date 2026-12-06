@@ -1,14 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://billofmaterials.art/schemas/v1/grid/sector.json",
-  "title": "billofmaterials - Grid Sector Spec",
+  "title": "billofmaterials/grid - Sector Spec",
   "description": "Schema for B.O.M. Sector Specication",
   "type": "object",
-  "required": [
-    "apiVersion",
-    "kind",
-    "metadata"
-  ],
+  "required": ["apiVersion", "kind", "metadata"],
   "properties": {
     "apiVersion": {
       "const": "billofmaterials.art/v1",
@@ -20,13 +16,7 @@
     },
     "metadata": {
       "type": "object",
-      "required": [
-        "name",
-        "shortName",
-        "company",
-        "kind",
-        "location"
-      ],
+      "required": ["name", "shortName", "company", "kind", "location"],
       "properties": {
         "name": {
           "type": "string",
@@ -45,12 +35,7 @@
         "kind": {
           "type": "string",
           "description": "Type of sector, e.g. facility, installation, cloud",
-          "enum": [
-            "agency",
-            "cloud",
-            "facility",
-            "installation"
-          ]
+          "enum": ["agency", "cloud", "facility", "installation"]
         },
         "altNames": {
           "type": "array",
@@ -63,12 +48,7 @@
         },
         "location": {
           "type": "object",
-          "required": [
-            "address",
-            "city",
-            "region",
-            "country"
-          ],
+          "required": ["address", "city", "region", "country"],
           "properties": {
             "realName": {
               "type": "string",
@@ -125,12 +105,7 @@
     "eventBuy": {
       "description": "Purchase event",
       "type": "object",
-      "required": [
-        "kind",
-        "date",
-        "owner",
-        "price"
-      ],
+      "required": ["kind", "date", "owner", "price"],
       "properties": {
         "kind": {
           "const": "buy",
@@ -155,10 +130,7 @@
     "eventBuild": {
       "description": "Build or construction event",
       "type": "object",
-      "required": [
-        "kind",
-        "date"
-      ],
+      "required": ["kind", "date"],
       "properties": {
         "kind": {
           "const": "build",
@@ -175,10 +147,7 @@
     "eventActivityStart": {
       "description": "Activity start event",
       "type": "object",
-      "required": [
-        "kind",
-        "date"
-      ],
+      "required": ["kind", "date"],
       "properties": {
         "kind": {
           "const": "activityStart",
@@ -195,10 +164,7 @@
     "eventActivityEnd": {
       "description": "Activity end event",
       "type": "object",
-      "required": [
-        "kind",
-        "date"
-      ],
+      "required": ["kind", "date"],
       "properties": {
         "kind": {
           "const": "activityEnd",
