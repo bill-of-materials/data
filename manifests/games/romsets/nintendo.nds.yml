@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Nintendo - Nintendo DS
+enabled: false  # no storage left for the DS torrents
 dats:
   - name: Nintendo - Nintendo DS (Decrypted)
     enabled: false
