@@ -4,4 +4,6 @@ kind: games/romset
 library: thecore
 libretroName: LeapFrog - Leapster Learning Game System
 dats:
-  - name: LeapFrog - Leapster Learning Game System
+  - name: LeapFrog - Leapster
+    sources:
+      - LeapFrog - Leapster Learning Game System

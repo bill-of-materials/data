@@ -5,8 +5,11 @@ library: thecore
 libretroName: Nintendo - Nintendo DS
 dats:
   - name: Nintendo - Nintendo DS (Decrypted)
+    enabled: false
   - name: Nintendo - Nintendo DS (Decrypted) (Aftermarket)
+    enabled: false
   - name: Nintendo - Nintendo DS (Download Play)
+    enabled: false
   - name: Nintendo - Nintendo DS (Encrypted)
     enabled: false
   - name: Nintendo - Nintendo DS (Encrypted) (Aftermarket)

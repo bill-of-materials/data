@@ -5,9 +5,11 @@ library: thecore
 libretroName: Nintendo - Nintendo DSi
 dats:
   - name: Nintendo - Nintendo DSi (Decrypted)
+    enabled: false
   - name: Nintendo - Nintendo DSi (Digital)
     enabled: false
   - name: Nintendo - Nintendo DSi (Digital) (CDN) (Decrypted)
+    enabled: false
   - name: Nintendo - Nintendo DSi (Digital) (CDN) (Encrypted)
     enabled: false
   - name: Nintendo - Nintendo DSi (Encrypted)
