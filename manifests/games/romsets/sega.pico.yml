@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Sega - PICO
+libretro:
+  name: Sega - PICO
 enabled: false
 dats:
   - name: Sega - PICO

@@ -2,6 +2,7 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Entex - Adventure Vision
+libretro:
+  name: Entex - Adventure Vision
 dats:
   - name: Entex - Adventure Vision

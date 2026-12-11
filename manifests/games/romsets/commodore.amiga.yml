@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Commodore - Amiga
-core: puae
+libretro:
+  name: Commodore - Amiga
+  core: puae
 dats:
   - name: Commodore - Amiga
   - name: Commodore - Amiga (Bitstream)

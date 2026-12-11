@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Nintendo DSi
+libretro:
+  name: Nintendo - Nintendo DSi
 enabled: false  # no storage left for the DSi torrents
 dats:
   - name: Nintendo - Nintendo DSi (Decrypted)

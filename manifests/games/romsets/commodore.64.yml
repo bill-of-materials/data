@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Commodore - 64
-core: vice_x64sc
+libretro:
+  name: Commodore - 64
+  core: vice_x64sc
 dats:
   - name: Commodore - Commodore 64
   - name: Commodore - Commodore 64 (Aftermarket)

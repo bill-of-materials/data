@@ -2,6 +2,7 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: VTech - CreatiVision
+libretro:
+  name: VTech - CreatiVision
 dats:
   - name: VTech - CreatiVision

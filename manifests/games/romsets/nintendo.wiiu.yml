@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Wii U
+libretro:
+  name: Nintendo - Wii U
 enabled: false
 dats:
   - name: Nintendo - Wii U (Digital) (CDN)

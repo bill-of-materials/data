@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Fairchild - Channel F
-core: freechaf
+libretro:
+  name: Fairchild - Channel F
+  core: freechaf
 dats:
   - name: Fairchild - Channel F
     sources:

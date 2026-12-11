@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Virtual Boy
-core: mednafen_vb
+libretro:
+  name: Nintendo - Virtual Boy
+  core: mednafen_vb
 dats:
   - name: Nintendo - Virtual Boy
   - name: Nintendo - Virtual Boy (Aftermarket)

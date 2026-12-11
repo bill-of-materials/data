@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Atari - 7800
-core: prosystem
+libretro:
+  name: Atari - 7800
+  core: prosystem
 dats:
   - name: Atari - 7800 (BIN) (Private)
     enabled: false

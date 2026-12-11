@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Nintendo Entertainment System
-core: mesen
+libretro:
+  name: Nintendo - Nintendo Entertainment System
+  core: mesen
 dats:
   - name: Nintendo - Nintendo Entertainment System (Headered)
   - name: Nintendo - Nintendo Entertainment System (Headered) (Aftermarket)

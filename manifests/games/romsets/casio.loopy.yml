@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Casio - Loopy
+libretro:
+  name: Casio - Loopy
 dats:
   - name: Casio - Loopy (BigEndian)
   - name: Casio - Loopy (LittleEndian)

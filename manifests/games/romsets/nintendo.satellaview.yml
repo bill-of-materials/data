@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Satellaview
+libretro:
+  name: Nintendo - Satellaview
 enabled: false
 dats:
   - name: Nintendo - Satellaview

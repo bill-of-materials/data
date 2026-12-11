@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Sharp - X68000
+libretro:
+  name: Sharp - X68000
 enabled: false
 dats:
   - name: Sharp - X68000 (Flux)

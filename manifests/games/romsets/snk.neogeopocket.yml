@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: SNK - Neo Geo Pocket
-core: mednafen_ngp
+libretro:
+  name: SNK - Neo Geo Pocket
+  core: mednafen_ngp
 dats:
   - name: SNK - NeoGeo Pocket

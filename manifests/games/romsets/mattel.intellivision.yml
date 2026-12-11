@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Mattel - Intellivision
-core: freeintv
+libretro:
+  name: Mattel - Intellivision
+  core: freeintv
 dats:
   - name: Mattel - Intellivision
   - name: Mattel - Intellivision (Aftermarket)

@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Amstrad - CPC
+libretro:
+  name: Amstrad - CPC
 enabled: false
 dats:
   - name: Amstrad - CPC (Flux)

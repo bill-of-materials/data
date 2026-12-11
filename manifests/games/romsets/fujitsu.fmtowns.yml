@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Fujitsu - FM Towns
+libretro:
+  name: Fujitsu - FM Towns
 enabled: false
 dats:
   - name: Fujitsu - FM Towns (Flux)

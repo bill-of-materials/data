@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Magnavox - Odyssey2
-core: o2em
+libretro:
+  name: Magnavox - Odyssey2
+  core: o2em
 dats:
   - name: Magnavox - Odyssey 2

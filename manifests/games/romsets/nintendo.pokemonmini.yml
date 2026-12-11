@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Pokemon Mini
-core: pokemini
+libretro:
+  name: Nintendo - Pokemon Mini
+  core: pokemini
 dats:
   - name: Nintendo - Pokemon Mini
   - name: Nintendo - Pokemon Mini (Aftermarket)

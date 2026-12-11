@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Sega - 32X
-core: picodrive
+libretro:
+  name: Sega - 32X
+  core: picodrive
 dats:
   - name: Sega - 32X
   - name: Sega - 32X (Aftermarket)

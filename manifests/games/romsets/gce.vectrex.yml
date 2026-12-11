@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: GCE - Vectrex
-core: vecx
+libretro:
+  name: GCE - Vectrex
+  core: vecx
 dats:
   - name: GCE - Vectrex
   - name: GCE - Vectrex (Aftermarket)

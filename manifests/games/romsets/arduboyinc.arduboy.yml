@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Arduboy Inc - Arduboy
+libretro:
+  name: Arduboy Inc - Arduboy
 enabled: false
 dats:
   - name: Arduboy Inc - Arduboy

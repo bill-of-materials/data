@@ -2,6 +2,7 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Epoch - Super Cassette Vision
+libretro:
+  name: Epoch - Super Cassette Vision
 dats:
   - name: Epoch - Super Cassette Vision

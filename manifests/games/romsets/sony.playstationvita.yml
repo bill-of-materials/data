@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Sony - PlayStation Vita
+libretro:
+  name: Sony - PlayStation Vita
 enabled: false
 dats:
   - name: Sony - PlayStation Vita (BlackFinPSV)

@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Game Boy Advance
-core: mgba
+libretro:
+  name: Nintendo - Game Boy Advance
+  core: mgba
 dats:
   - name: Nintendo - Game Boy Advance
   - name: Nintendo - Game Boy Advance (Aftermarket)

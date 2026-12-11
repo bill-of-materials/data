@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Bandai - WonderSwan Color
-core: mednafen_wswan
+libretro:
+  name: Bandai - WonderSwan Color
+  core: mednafen_wswan
 dats:
   - name: Bandai - WonderSwan Color
   - name: Bandai - WonderSwan Color (Aftermarket)

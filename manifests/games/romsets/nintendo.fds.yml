@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Family Computer Disk System
-core: mesen
+libretro:
+  name: Nintendo - Family Computer Disk System
+  core: mesen
 dats:
   - name: Nintendo - Family Computer Disk System (FDS)
     # the original BIOS (disksys.rom of libretro's System.dat) over its re-releases: by region, --single picks

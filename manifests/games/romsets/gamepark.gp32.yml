@@ -2,6 +2,7 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: GamePark - GP32
+libretro:
+  name: GamePark - GP32
 dats:
   - name: GamePark - GP32

@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Emerson - Arcadia 2001
+libretro:
+  name: Emerson - Arcadia 2001
 enabled: false
 dats:
   - name: Emerson - Arcadia 2001

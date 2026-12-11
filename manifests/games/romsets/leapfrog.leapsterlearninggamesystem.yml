@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: LeapFrog - Leapster Learning Game System
+libretro:
+  name: LeapFrog - Leapster Learning Game System
 dats:
   - name: LeapFrog - Leapster
     sources:

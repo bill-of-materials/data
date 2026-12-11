@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Apple - II
+libretro:
+  name: Apple - II
 enabled: false
 dats:
   - name: Apple - II (A2R)

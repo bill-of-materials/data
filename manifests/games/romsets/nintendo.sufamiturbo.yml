@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Sufami Turbo
+libretro:
+  name: Nintendo - Sufami Turbo
 enabled: false
 dats:
   - name: Nintendo - Sufami Turbo

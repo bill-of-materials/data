@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Sharp - X1
+libretro:
+  name: Sharp - X1
 enabled: false
 dats:
   - name: Sharp - X1 (Waveform)

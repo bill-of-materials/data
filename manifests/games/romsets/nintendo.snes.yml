@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Super Nintendo Entertainment System
-core: snes9x
+libretro:
+  name: Nintendo - Super Nintendo Entertainment System
+  core: snes9x
 dats:
   - name: Nintendo - Super Nintendo Entertainment System
   - name: Nintendo - Super Nintendo Entertainment System (Aftermarket)

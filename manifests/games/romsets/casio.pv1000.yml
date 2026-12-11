@@ -2,6 +2,7 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Casio - PV-1000
+libretro:
+  name: Casio - PV-1000
 dats:
   - name: Casio - PV-1000

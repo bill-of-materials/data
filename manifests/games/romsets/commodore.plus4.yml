@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Commodore - Plus-4
+libretro:
+  name: Commodore - Plus-4
 enabled: false
 dats:
   - name: Commodore - Plus-4

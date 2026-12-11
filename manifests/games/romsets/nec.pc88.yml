@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: NEC - PC-88
+libretro:
+  name: NEC - PC-88
 enabled: false
 dats:
   - name: NEC - PC-88 (Flux)

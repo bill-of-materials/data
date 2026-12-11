@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Nintendo 3DS
+libretro:
+  name: Nintendo - Nintendo 3DS
 enabled: false
 dats:
   - name: Nintendo - Nintendo 3DS (Decrypted)

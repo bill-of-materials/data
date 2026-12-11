@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Sony - PlayStation Portable (PSN)
+libretro:
+  name: Sony - PlayStation Portable (PSN)
 description: removed for lack of storage, enable once the torrent is back
 enabled: false
 dats:

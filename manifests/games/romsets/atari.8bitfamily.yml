@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Atari - 8-bit Family
+libretro:
+  name: Atari - 8-bit Family
 enabled: false
 dats:
   - name: Atari - 8-bit Family

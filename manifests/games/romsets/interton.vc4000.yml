@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Interton - VC 4000
+libretro:
+  name: Interton - VC 4000
 enabled: false
 dats:
   - name: Interton - VC 4000

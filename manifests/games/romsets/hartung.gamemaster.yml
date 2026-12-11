@@ -2,6 +2,7 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Hartung - Game Master
+libretro:
+  name: Hartung - Game Master
 dats:
   - name: Hartung - Game Master

@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Sony - PlayStation
+libretro:
+  name: Sony - PlayStation
 enabled: false
 dats:
   - name: Sony - PlayStation (PS one Classics) (PSN)

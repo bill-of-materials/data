@@ -2,6 +2,7 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - Nintendo 64DD
+libretro:
+  name: Nintendo - Nintendo 64DD
 dats:
   - name: Nintendo - Nintendo 64DD

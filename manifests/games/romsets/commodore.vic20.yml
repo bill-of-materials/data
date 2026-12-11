@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Commodore - VIC-20
+libretro:
+  name: Commodore - VIC-20
 enabled: false
 dats:
   - name: Commodore - VIC-20

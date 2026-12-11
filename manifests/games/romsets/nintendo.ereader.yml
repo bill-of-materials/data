@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Nintendo - e-Reader
+libretro:
+  name: Nintendo - e-Reader
 dats:
   - name: Nintendo - Game Boy Advance (e-Reader)
   - name: Nintendo - Game Boy Advance (e-Reader) (Aftermarket)

@@ -2,7 +2,8 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Sony - PlayStation 3 (PSN)
+libretro:
+  name: Sony - PlayStation 3 (PSN)
 enabled: false
 dats:
   - name: Sony - PlayStation 3 (PSN) (Content)

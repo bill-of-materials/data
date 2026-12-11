@@ -2,6 +2,7 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Tiger - Game.com
+libretro:
+  name: Tiger - Game.com
 dats:
   - name: Tiger - Game.com

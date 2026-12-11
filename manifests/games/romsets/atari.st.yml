@@ -2,8 +2,9 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
-libretroName: Atari - ST
-core: hatari
+libretro:
+  name: Atari - ST
+  core: hatari
 dats:
   - name: Atari - Atari ST
     sources:
