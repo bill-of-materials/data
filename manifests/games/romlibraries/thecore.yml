@@ -11,6 +11,8 @@ datpack:
   - /media/core/games/roms.incoming/Unofficial - *.zip
 sourceRoot: /media/core/games/roms.incoming/No-Intro
 outputRoot: /media/core/games/roms.lib
+# libretro's list of BIOS files (core games roms systemdat_refresh): installed in _retroarch._common/system
+systemDat: /media/core/games/roms.incoming/libretro - System.dat
 # the RetroArch installs playing from the library: each one gets _retroarch.<host>/ in outputRoot
 # (playlists with its own paths, paths.cfg to #include, README); _retroarch._common/ is shared
 retroarch:

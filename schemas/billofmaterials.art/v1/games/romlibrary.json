@@ -51,6 +51,10 @@
       "type": "string",
       "description": "Absolute folder holding the seeded fullsets"
     },
+    "systemDat": {
+      "type": "string",
+      "description": "Absolute path of libretro's System.dat (core games roms systemdat_refresh downloads it): the BIOS files link and retroarch install in _retroarch._common/system, under libretro's names"
+    },
     "outputRoot": {
       "type": "string",
       "description": "Absolute folder where the library is built"
