@@ -5,6 +5,9 @@ library: thecore
 libretroName: Nintendo - Family Computer Disk System
 dats:
   - name: Nintendo - Family Computer Disk System (FDS)
+    # the original BIOS (disksys.rom of libretro's System.dat) over its re-releases: by region, --single picks
+    # the World Game & Watch one, which cores do not take
+    igirArgs: ["--prefer-game-regex", '/^\[BIOS\] Family Computer Disk System \(Japan\) \(En\) \(Rev 1\)$/']
   - name: Nintendo - Family Computer Disk System (FDS) (Aftermarket)
     enabled: false
   - name: Nintendo - Family Computer Disk System (QD)
