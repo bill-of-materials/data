@@ -3,7 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Nintendo - Wii
-enabled: true
+enabled: false
 dats:
   - name: Nintendo - Wii (Digital) (CDN)
   - name: Nintendo - Wii (Starlight Fun Center)
