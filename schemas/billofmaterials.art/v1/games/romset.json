@@ -42,7 +42,7 @@
     "core": {
       "type": "string",
       "pattern": "^[a-z0-9][a-z0-9_]*$",
-      "description": "libretro core of the system's playlists, by its file name without _libretro.dll/.so (picodrive): each host's playlist names it in that host's cores folder"
+      "description": "libretro core of the system's playlists, by its file name without _libretro.dll/.so (picodrive): core games roms retroarch cores downloads it for each host, each host's playlist names it in that host's cores folder"
     },
     "dats": {
       "type": "array",

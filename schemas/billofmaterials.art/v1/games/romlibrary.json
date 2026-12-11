@@ -70,6 +70,7 @@
         "type": "object",
         "required": [
           "platform",
+          "arch",
           "folders"
         ],
         "additionalProperties": false,
@@ -81,11 +82,18 @@
             ],
             "description": "OS of the install: the path syntax of its files"
           },
+          "arch": {
+            "enum": [
+              "x86_64",
+              "aarch64",
+              "armhf"
+            ],
+            "description": "CPU of the install (uname -m; x86_64 only on windows): the libretro cores core games roms retroarch cores downloads for it"
+          },
           "folders": {
             "type": "object",
             "required": [
-              "root",
-              "cores"
+              "root"
             ],
             "additionalProperties": false,
             "description": "Folders of the install",
@@ -96,7 +104,7 @@
               },
               "cores": {
                 "type": "string",
-                "description": "The install's folder of libretro cores (absolute path of its platform): its playlists launch the core of each romset from there"
+                "description": "Override: the install's own folder of libretro cores (absolute path of its platform), which its playlists and paths.cfg then name and core games roms retroarch cores leaves alone; by default the cores are downloaded to _retroarch.<host>/cores of outputRoot"
               }
             }
           }

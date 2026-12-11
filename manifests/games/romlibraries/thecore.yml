@@ -15,12 +15,29 @@ outputRoot: /media/core/games/roms.lib
 systemDat: /media/core/games/roms.incoming/libretro - System.dat
 # the RetroArch installs playing from the library: each one gets _retroarch.<host>/ in outputRoot
 # (playlists with its own paths, paths.cfg to #include, README); _retroarch._common/ is shared
-# cores: where each install keeps its libretro cores (the Pis' are a guess until RetroArch is set up there)
+# arch: the CPU (uname -m), the cores core games roms retroarch cores downloads to _retroarch.<host>/cores
+# (folders.cores: an install's own cores folder instead, left to it)
 retroarch:
-  thecore:     { platform: linux,   folders: { root: /media/core/games/roms.lib, cores: /home/ypiolet/.config/retroarch/cores } }
-  equinox:     { platform: linux,   folders: { root: /media/core/games/roms.lib, cores: /home/ypiolet/.config/retroarch/cores } }
-  noctambulis: { platform: linux,   folders: { root: /media/core/games/roms.lib, cores: /home/ypiolet/.config/retroarch/cores } }
-  aby7:        { platform: windows, folders: { root: 'G:\roms.lib', cores: 'c:\tools\retroarch-win64\cores' } }
+  thecore:
+    platform: linux
+    arch: x86_64
+    folders:
+      root: /media/core/games/roms.lib
+  equinox:
+    platform: linux
+    arch: aarch64
+    folders:
+      root: /media/core/games/roms.lib
+  noctambulis:
+    platform: linux
+    arch: aarch64
+    folders:
+      root: /media/core/games/roms.lib
+  aby7:
+    platform: windows
+    arch: x86_64
+    folders:
+      root: 'G:\roms.lib'
 defaults:
   mode: hardlink
   preferRegion: [FRA, EUR, WORLD, USA]
