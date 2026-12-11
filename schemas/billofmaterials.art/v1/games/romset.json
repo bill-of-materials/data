@@ -9,7 +9,13 @@
       "$ref": "romlibrary.json#/$defs/options"
     }
   ],
-  "required": ["apiVersion", "kind", "library", "libretroName", "dats"],
+  "required": [
+    "apiVersion",
+    "kind",
+    "library",
+    "libretroName",
+    "dats"
+  ],
   "properties": {
     "apiVersion": {
       "type": "string",
@@ -208,7 +214,9 @@
           "$ref": "romlibrary.json#/$defs/options"
         }
       ],
-      "required": ["name"],
+      "required": [
+        "name"
+      ],
       "properties": {
         "name": {
           "type": "string",
