@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Atari - 5200
+core: a5200
 dats:
   - name: Atari - Atari 5200
     sources:

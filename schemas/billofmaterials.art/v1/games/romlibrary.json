@@ -84,7 +84,8 @@
           "folders": {
             "type": "object",
             "required": [
-              "root"
+              "root",
+              "cores"
             ],
             "additionalProperties": false,
             "description": "Folders of the install",
@@ -92,6 +93,10 @@
               "root": {
                 "type": "string",
                 "description": "The library's outputRoot as this install sees it (absolute path of its platform)"
+              },
+              "cores": {
+                "type": "string",
+                "description": "The install's folder of libretro cores (absolute path of its platform): its playlists launch the core of each romset from there"
               }
             }
           }

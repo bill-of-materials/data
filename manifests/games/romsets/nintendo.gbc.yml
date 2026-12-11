@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Nintendo - Game Boy Color
+core: gambatte
 dats:
   - name: Nintendo - Game Boy Color
   - name: Nintendo - Game Boy Color (Aftermarket)

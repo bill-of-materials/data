@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Microsoft - MSX
+core: bluemsx
 dats:
   - name: Microsoft - MSX
   - name: Microsoft - MSX (Aftermarket)

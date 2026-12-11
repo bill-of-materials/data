@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Nintendo - Wii
+core: dolphin
 enabled: true
 dats:
   # WiiWare, Virtual Console and channels as installable .wad, which Dolphin opens

@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Sega - Master System - Mark III
+core: genesis_plus_gx
 dats:
   - name: Sega - Master System - Mark III
   - name: Sega - Master System - Mark III (Aftermarket)

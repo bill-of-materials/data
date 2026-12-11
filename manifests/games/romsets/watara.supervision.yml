@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Watara - Supervision
+core: potator
 dats:
   - name: Watara - Supervision
   - name: Watara - Supervision (Aftermarket)

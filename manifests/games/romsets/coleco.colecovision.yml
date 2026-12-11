@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Coleco - ColecoVision
+core: gearcoleco
 dats:
   - name: Coleco - ColecoVision
   - name: Coleco - ColecoVision (Aftermarket)

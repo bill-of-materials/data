@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Atari - Lynx
+core: handy
 dats:
   - name: Atari - Atari Lynx (BLL)
     sources:

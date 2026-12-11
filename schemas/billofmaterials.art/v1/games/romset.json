@@ -39,6 +39,11 @@
       "$ref": "#/$defs/libretroName",
       "description": "Name of the system in the libretro database"
     },
+    "core": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_]*$",
+      "description": "libretro core of the system's playlists, by its file name without _libretro.dll/.so (picodrive): each host's playlist names it in that host's cores folder"
+    },
     "dats": {
       "type": "array",
       "minItems": 1,

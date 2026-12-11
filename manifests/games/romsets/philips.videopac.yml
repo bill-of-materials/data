@@ -3,5 +3,6 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Philips - Videopac+
+core: o2em
 dats:
   - name: Philips - Videopac+

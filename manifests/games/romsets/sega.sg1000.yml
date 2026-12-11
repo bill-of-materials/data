@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Sega - SG-1000
+core: genesis_plus_gx
 dats:
   - name: Sega - SG-1000 - SC-3000
     sources:

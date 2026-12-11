@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Nintendo - Game Boy
+core: gambatte
 dats:
   - name: Nintendo - Game Boy
   - name: Nintendo - Game Boy (Aftermarket)

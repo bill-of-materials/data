@@ -3,6 +3,7 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Atari - Jaguar
+core: virtualjaguar
 dats:
   - name: Atari - Atari Jaguar (ABS)
     enabled: false
