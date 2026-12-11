@@ -7,6 +7,8 @@ datpack:
   # then the standard pack for the DATs it lacks (Aftermarket)
   - /media/core/games/roms.incoming/No-Intro Love Pack (PC) (*).zip
   - /media/core/games/roms.incoming/No-Intro Love Pack (DAT) (*).zip
+  # unofficial DATs of no-intro.org, one zip per DAT (dated by its version stamp): the newest of each
+  - /media/core/games/roms.incoming/Unofficial - *.zip
 sourceRoot: /media/core/games/roms.incoming/No-Intro
 outputRoot: /media/core/games/roms.lib
 # the RetroArch installs playing from the library: each one gets _retroarch.<host>/ in outputRoot

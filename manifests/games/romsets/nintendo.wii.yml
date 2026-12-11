@@ -3,8 +3,14 @@ apiVersion: billofmaterials.art/v1
 kind: games/romset
 library: thecore
 libretroName: Nintendo - Wii
-enabled: false
+enabled: true
 dats:
+  # WiiWare, Virtual Console and channels as installable .wad, which Dolphin opens
+  - name: Unofficial - Nintendo - Wii (Digital) (Deprecated) (WAD)
+    sources:
+      - Nintendo - Wii (Digital) (WAD)
+  # encrypted shop downloads without tickets: no file RetroArch can launch
   - name: Nintendo - Wii (Digital) (CDN)
+    enabled: false
   - name: Nintendo - Wii (Starlight Fun Center)
     enabled: false

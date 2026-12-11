@@ -29,7 +29,7 @@
       "description": "Free text about the library"
     },
     "datpack": {
-      "description": "Glob of the DAT pack zip, or globs of several packs; the newest match of each glob by the (YYYY-MM-DD) in its name wins, and a DAT is read from the first pack that holds it",
+      "description": "Glob of the DAT pack zip, or globs of several packs; each glob gives the newest pack of each kind it matches (the name without its (YYYY-MM-DD) or (YYYYMMDD-HHMMSS) date: one Love Pack, or one zip per DAT), parent/clone packs first, and a DAT is read from the first pack that holds it",
       "oneOf": [
         {
           "type": "string",
