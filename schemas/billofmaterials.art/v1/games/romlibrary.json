@@ -10,7 +10,7 @@
     "datpack",
     "sourceRoot",
     "outputRoot",
-    "retroarchPlaylistPath",
+    "retroarch",
     "defaults"
   ],
   "properties": {
@@ -55,9 +55,44 @@
       "type": "string",
       "description": "Absolute folder where the library is built"
     },
-    "retroarchPlaylistPath": {
-      "type": "string",
-      "description": "Absolute folder where the RetroArch playlists are written"
+    "retroarch": {
+      "type": "object",
+      "minProperties": 1,
+      "description": "The RetroArch installs using the library, by host name: core games roms writes each one's folder _retroarch.<host>/ in outputRoot",
+      "propertyNames": {
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "platform",
+          "folders"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "platform": {
+            "enum": [
+              "linux",
+              "windows"
+            ],
+            "description": "OS of the install: the path syntax of its files"
+          },
+          "folders": {
+            "type": "object",
+            "required": [
+              "root"
+            ],
+            "additionalProperties": false,
+            "description": "Folders of the install",
+            "properties": {
+              "root": {
+                "type": "string",
+                "description": "The library's outputRoot as this install sees it (absolute path of its platform)"
+              }
+            }
+          }
+        }
+      }
     },
     "defaults": {
       "description": "Default options of every romset of the library",
@@ -132,7 +167,11 @@
       "description": "Options shared by the library defaults, a romset and a DAT; a more specific level overrides a broader one, lists replace",
       "properties": {
         "mode": {
-          "enum": ["hardlink", "symlink", "copy"],
+          "enum": [
+            "hardlink",
+            "symlink",
+            "copy"
+          ],
           "description": "How files reach the library: hardlink or symlink (igir link) or copy"
         },
         "preferRegion": {

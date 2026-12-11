@@ -9,7 +9,13 @@ datpack:
   - /media/core/games/roms.incoming/No-Intro Love Pack (DAT) (*).zip
 sourceRoot: /media/core/games/roms.incoming/No-Intro
 outputRoot: /media/core/games/roms.lib
-retroarchPlaylistPath: /media/core/games/roms.lib/_playlists/
+# the RetroArch installs playing from the library: each one gets _retroarch.<host>/ in outputRoot
+# (playlists with its own paths, paths.cfg to #include, README); _retroarch._common/ is shared
+retroarch:
+  thecore:     { platform: linux,   folders: { root: /media/core/games/roms.lib } }
+  equinox:     { platform: linux,   folders: { root: /media/core/games/roms.lib } }
+  noctambulis: { platform: linux,   folders: { root: /media/core/games/roms.lib } }
+  aby7:        { platform: windows, folders: { root: 'G:\roms.lib' } }
 defaults:
   mode: hardlink
   preferRegion: [FRA, EUR, WORLD, USA]
