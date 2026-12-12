@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: NEC - PC Engine - TurboGrafx 16
   core: mednafen_pce_fast
+esde:
+  name: pcengine
 dats:
   - name: NEC - PC Engine - TurboGrafx-16
   - name: NEC - PC Engine - TurboGrafx-16 (Aftermarket)

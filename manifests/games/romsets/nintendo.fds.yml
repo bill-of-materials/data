@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Nintendo - Family Computer Disk System
   core: mesen
+esde:
+  name: fds
 dats:
   - name: Nintendo - Family Computer Disk System (FDS)
     # the original BIOS (disksys.rom of libretro's System.dat) over its re-releases: by region, --single picks

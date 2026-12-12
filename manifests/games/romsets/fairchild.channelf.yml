@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Fairchild - Channel F
   core: freechaf
+esde:
+  name: channelf
 dats:
   - name: Fairchild - Channel F
     sources:

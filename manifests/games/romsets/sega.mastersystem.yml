@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Sega - Master System - Mark III
   core: genesis_plus_gx
+esde:
+  name: mastersystem
 dats:
   - name: Sega - Master System - Mark III
   - name: Sega - Master System - Mark III (Aftermarket)

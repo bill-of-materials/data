@@ -4,5 +4,7 @@ kind: games/romset
 library: thecore
 libretro:
   name: Tiger - Game.com
+esde:
+  name: gamecom
 dats:
   - name: Tiger - Game.com

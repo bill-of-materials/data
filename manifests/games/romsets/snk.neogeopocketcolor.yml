@@ -5,5 +5,7 @@ library: thecore
 libretro:
   name: SNK - Neo Geo Pocket Color
   core: mednafen_ngp
+esde:
+  name: ngpc
 dats:
   - name: SNK - NeoGeo Pocket Color

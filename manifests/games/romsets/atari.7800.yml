@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Atari - 7800
   core: prosystem
+esde:
+  name: atari7800
 dats:
   - name: Atari - 7800 (BIN) (Private)
     enabled: false

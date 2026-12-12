@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: NEC - PC Engine SuperGrafx
   core: mednafen_supergrafx
+esde:
+  name: supergrafx
 dats:
   - name: NEC - PC Engine SuperGrafx
   - name: NEC - PC Engine SuperGrafx (Aftermarket)

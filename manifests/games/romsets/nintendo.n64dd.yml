@@ -4,5 +4,7 @@ kind: games/romset
 library: thecore
 libretro:
   name: Nintendo - Nintendo 64DD
+esde:
+  name: n64dd
 dats:
   - name: Nintendo - Nintendo 64DD

@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Microsoft - MSX
   core: bluemsx
+esde:
+  name: msx1
 dats:
   - name: Microsoft - MSX
   - name: Microsoft - MSX (Aftermarket)

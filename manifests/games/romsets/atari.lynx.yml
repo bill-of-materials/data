@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Atari - Lynx
   core: handy
+esde:
+  name: atarilynx
 dats:
   - name: Atari - Atari Lynx (BLL)
     sources:

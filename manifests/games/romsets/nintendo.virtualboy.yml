@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Nintendo - Virtual Boy
   core: mednafen_vb
+esde:
+  name: virtualboy
 dats:
   - name: Nintendo - Virtual Boy
   - name: Nintendo - Virtual Boy (Aftermarket)

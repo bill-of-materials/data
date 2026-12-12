@@ -4,5 +4,7 @@ kind: games/romset
 library: thecore
 libretro:
   name: VTech - CreatiVision
+esde:
+  name: crvision
 dats:
   - name: VTech - CreatiVision

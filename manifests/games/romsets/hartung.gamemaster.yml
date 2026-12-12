@@ -4,5 +4,7 @@ kind: games/romset
 library: thecore
 libretro:
   name: Hartung - Game Master
+esde:
+  name: gmaster
 dats:
   - name: Hartung - Game Master

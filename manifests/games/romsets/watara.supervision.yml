@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Watara - Supervision
   core: potator
+esde:
+  name: supervision
 dats:
   - name: Watara - Supervision
   - name: Watara - Supervision (Aftermarket)

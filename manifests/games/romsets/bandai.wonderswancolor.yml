@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Bandai - WonderSwan Color
   core: mednafen_wswan
+esde:
+  name: wonderswancolor
 dats:
   - name: Bandai - WonderSwan Color
   - name: Bandai - WonderSwan Color (Aftermarket)

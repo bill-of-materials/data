@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Sega - Mega Drive - Genesis
   core: genesis_plus_gx
+esde:
+  name: megadrive
 dats:
   - name: Sega - Mega Drive - Genesis
   - name: Sega - Mega Drive - Genesis (Aftermarket)

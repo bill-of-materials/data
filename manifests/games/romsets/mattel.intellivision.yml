@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Mattel - Intellivision
   core: freeintv
+esde:
+  name: intellivision
 dats:
   - name: Mattel - Intellivision
   - name: Mattel - Intellivision (Aftermarket)

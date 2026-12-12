@@ -4,5 +4,7 @@ kind: games/romset
 library: thecore
 libretro:
   name: Casio - PV-1000
+esde:
+  name: pv1000
 dats:
   - name: Casio - PV-1000

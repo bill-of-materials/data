@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: GCE - Vectrex
   core: vecx
+esde:
+  name: vectrex
 dats:
   - name: GCE - Vectrex
   - name: GCE - Vectrex (Aftermarket)

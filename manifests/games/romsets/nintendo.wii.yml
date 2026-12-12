@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Nintendo - Wii
   core: dolphin
+esde:
+  name: wii
 enabled: true
 dats:
   # WiiWare, Virtual Console and channels as installable .wad, which Dolphin opens

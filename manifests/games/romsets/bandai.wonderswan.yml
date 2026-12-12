@@ -5,5 +5,7 @@ library: thecore
 libretro:
   name: Bandai - WonderSwan
   core: mednafen_wswan
+esde:
+  name: wonderswan
 dats:
   - name: Bandai - WonderSwan

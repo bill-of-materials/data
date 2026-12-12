@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Nintendo - Super Nintendo Entertainment System
   core: snes9x
+esde:
+  name: snes
 dats:
   - name: Nintendo - Super Nintendo Entertainment System
   - name: Nintendo - Super Nintendo Entertainment System (Aftermarket)

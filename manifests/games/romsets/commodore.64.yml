@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Commodore - 64
   core: vice_x64sc
+esde:
+  name: c64
 dats:
   - name: Commodore - Commodore 64
   - name: Commodore - Commodore 64 (Aftermarket)

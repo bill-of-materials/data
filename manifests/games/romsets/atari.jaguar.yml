@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Atari - Jaguar
   core: virtualjaguar
+esde:
+  name: atarijaguar
 dats:
   - name: Atari - Atari Jaguar (ABS)
     enabled: false

@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Coleco - ColecoVision
   core: gearcoleco
+esde:
+  name: colecovision
 dats:
   - name: Coleco - ColecoVision
   - name: Coleco - ColecoVision (Aftermarket)

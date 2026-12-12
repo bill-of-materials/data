@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Sega - 32X
   core: picodrive
+esde:
+  name: sega32x
 dats:
   - name: Sega - 32X
   - name: Sega - 32X (Aftermarket)

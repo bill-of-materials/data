@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Nintendo - Game Boy
   core: gambatte
+esde:
+  name: gb
 dats:
   - name: Nintendo - Game Boy
   - name: Nintendo - Game Boy (Aftermarket)

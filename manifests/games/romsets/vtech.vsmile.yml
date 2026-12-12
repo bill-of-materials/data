@@ -4,5 +4,7 @@ kind: games/romset
 library: thecore
 libretro:
   name: VTech - V.Smile
+esde:
+  name: vsmile
 dats:
   - name: VTech - V.Smile

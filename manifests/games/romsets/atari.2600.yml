@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Atari - 2600
   core: stella
+esde:
+  name: atari2600
 dats:
   - name: Atari - Atari 2600
     sources:

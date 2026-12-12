@@ -4,5 +4,7 @@ kind: games/romset
 library: thecore
 libretro:
   name: Funtech - Super Acan
+esde:
+  name: supracan
 dats:
   - name: Funtech - Super Acan

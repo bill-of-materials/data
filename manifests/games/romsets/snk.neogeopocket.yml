@@ -5,5 +5,7 @@ library: thecore
 libretro:
   name: SNK - Neo Geo Pocket
   core: mednafen_ngp
+esde:
+  name: ngp
 dats:
   - name: SNK - NeoGeo Pocket

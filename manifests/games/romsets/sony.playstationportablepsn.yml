@@ -4,6 +4,8 @@ kind: games/romset
 library: thecore
 libretro:
   name: Sony - PlayStation Portable (PSN)
+esde:
+  name: psp
 description: removed for lack of storage, enable once the torrent is back
 enabled: false
 dats:

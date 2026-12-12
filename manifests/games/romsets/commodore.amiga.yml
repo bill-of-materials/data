@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Commodore - Amiga
   core: puae
+esde:
+  name: amiga
 dats:
   - name: Commodore - Amiga
   - name: Commodore - Amiga (Bitstream)

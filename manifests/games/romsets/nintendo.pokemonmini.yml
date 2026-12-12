@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Nintendo - Pokemon Mini
   core: pokemini
+esde:
+  name: pokemini
 dats:
   - name: Nintendo - Pokemon Mini
   - name: Nintendo - Pokemon Mini (Aftermarket)

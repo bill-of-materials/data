@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Nintendo - Nintendo 64
   core: mupen64plus_next
+esde:
+  name: n64
 dats:
   - name: Nintendo - Nintendo 64 (BigEndian)
   - name: Nintendo - Nintendo 64 (BigEndian) (Aftermarket)

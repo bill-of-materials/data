@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Atari - ST
   core: hatari
+esde:
+  name: atarist
 dats:
   - name: Atari - Atari ST
     sources:

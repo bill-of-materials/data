@@ -5,5 +5,7 @@ library: thecore
 libretro:
   name: Magnavox - Odyssey2
   core: o2em
+esde:
+  name: odyssey2
 dats:
   - name: Magnavox - Odyssey 2

@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Nintendo - Game Boy Advance
   core: mgba
+esde:
+  name: gba
 dats:
   - name: Nintendo - Game Boy Advance
   - name: Nintendo - Game Boy Advance (Aftermarket)

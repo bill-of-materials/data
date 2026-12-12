@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Atari - 5200
   core: a5200
+esde:
+  name: atari5200
 dats:
   - name: Atari - Atari 5200
     sources:

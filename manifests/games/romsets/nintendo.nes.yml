@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Nintendo - Nintendo Entertainment System
   core: mesen
+esde:
+  name: nes
 dats:
   - name: Nintendo - Nintendo Entertainment System (Headered)
   - name: Nintendo - Nintendo Entertainment System (Headered) (Aftermarket)

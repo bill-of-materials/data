@@ -4,5 +4,7 @@ kind: games/romset
 library: thecore
 libretro:
   name: Epoch - Super Cassette Vision
+esde:
+  name: scv
 dats:
   - name: Epoch - Super Cassette Vision

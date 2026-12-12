@@ -5,6 +5,8 @@ library: thecore
 libretro:
   name: Sega - Game Gear
   core: genesis_plus_gx
+esde:
+  name: gamegear
 dats:
   - name: Sega - Game Gear
   - name: Sega - Game Gear (Aftermarket)
