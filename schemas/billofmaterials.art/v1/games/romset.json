@@ -54,6 +54,28 @@
         }
       }
     },
+    "esde": {
+      "description": "The romset in ES-DE (core games roms esde settings); missing or null: left out of ES-DE",
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$",
+              "description": "ES-DE system name: its theme and scraper platform (nes, snes, megadrive…); the system of each enabled DAT is named <name>.<words in parentheses of the DAT name not in every DAT of the romset>"
+            }
+          }
+        }
+      ]
+    },
     "dats": {
       "type": "array",
       "minItems": 1,
