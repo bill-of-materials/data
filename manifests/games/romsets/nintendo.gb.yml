@@ -7,6 +7,7 @@ libretro:
   core: gambatte
 esde:
   name: gb
+retroachievementId: 4  # RetroAchievements console
 dats:
   - name: Nintendo - Game Boy
   - name: Nintendo - Game Boy (Aftermarket)

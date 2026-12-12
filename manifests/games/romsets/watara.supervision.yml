@@ -7,6 +7,7 @@ libretro:
   core: potator
 esde:
   name: supervision
+retroachievementId: 63  # RetroAchievements console
 dats:
   - name: Watara - Supervision
   - name: Watara - Supervision (Aftermarket)

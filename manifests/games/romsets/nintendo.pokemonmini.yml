@@ -7,6 +7,7 @@ libretro:
   core: pokemini
 esde:
   name: pokemini
+retroachievementId: 24  # RetroAchievements console
 dats:
   - name: Nintendo - Pokemon Mini
   - name: Nintendo - Pokemon Mini (Aftermarket)

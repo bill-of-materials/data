@@ -7,6 +7,7 @@ libretro:
   core: mednafen_vb
 esde:
   name: virtualboy
+retroachievementId: 28  # RetroAchievements console
 dats:
   - name: Nintendo - Virtual Boy
   - name: Nintendo - Virtual Boy (Aftermarket)

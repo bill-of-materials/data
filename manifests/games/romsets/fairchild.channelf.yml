@@ -7,6 +7,7 @@ libretro:
   core: freechaf
 esde:
   name: channelf
+retroachievementId: 57  # RetroAchievements console
 dats:
   - name: Fairchild - Channel F
     sources:

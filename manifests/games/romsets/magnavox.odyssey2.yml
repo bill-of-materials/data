@@ -7,5 +7,6 @@ libretro:
   core: o2em
 esde:
   name: odyssey2
+retroachievementId: 23  # RetroAchievements console
 dats:
   - name: Magnavox - Odyssey 2

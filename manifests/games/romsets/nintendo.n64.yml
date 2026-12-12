@@ -7,6 +7,7 @@ libretro:
   core: mupen64plus_next
 esde:
   name: n64
+retroachievementId: 2  # RetroAchievements console
 dats:
   - name: Nintendo - Nintendo 64 (BigEndian)
   - name: Nintendo - Nintendo 64 (BigEndian) (Aftermarket)

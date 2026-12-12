@@ -7,6 +7,7 @@ libretro:
   core: mednafen_supergrafx
 esde:
   name: supergrafx
+retroachievementId: 8  # RetroAchievements console
 dats:
   - name: NEC - PC Engine SuperGrafx
   - name: NEC - PC Engine SuperGrafx (Aftermarket)

@@ -7,6 +7,7 @@ libretro:
   core: handy
 esde:
   name: atarilynx
+retroachievementId: 13  # RetroAchievements console
 dats:
   - name: Atari - Atari Lynx (BLL)
     sources:

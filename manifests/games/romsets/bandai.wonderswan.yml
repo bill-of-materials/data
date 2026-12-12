@@ -7,5 +7,6 @@ libretro:
   core: mednafen_wswan
 esde:
   name: wonderswan
+retroachievementId: 53  # RetroAchievements console
 dats:
   - name: Bandai - WonderSwan

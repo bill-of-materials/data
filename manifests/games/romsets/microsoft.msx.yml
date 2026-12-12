@@ -7,6 +7,7 @@ libretro:
   core: bluemsx
 esde:
   name: msx1
+retroachievementId: 29  # RetroAchievements console
 dats:
   - name: Microsoft - MSX
   - name: Microsoft - MSX (Aftermarket)

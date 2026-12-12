@@ -7,6 +7,7 @@ libretro:
   core: vecx
 esde:
   name: vectrex
+retroachievementId: 46  # RetroAchievements console
 dats:
   - name: GCE - Vectrex
   - name: GCE - Vectrex (Aftermarket)

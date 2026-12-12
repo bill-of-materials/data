@@ -7,6 +7,7 @@ libretro:
   core: genesis_plus_gx
 esde:
   name: mastersystem
+retroachievementId: 11  # RetroAchievements console
 dats:
   - name: Sega - Master System - Mark III
   - name: Sega - Master System - Mark III (Aftermarket)

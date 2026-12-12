@@ -7,5 +7,6 @@ libretro:
   core: mednafen_ngp
 esde:
   name: ngp
+retroachievementId: 14  # RetroAchievements console
 dats:
   - name: SNK - NeoGeo Pocket

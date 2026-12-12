@@ -7,6 +7,7 @@ libretro:
   core: gambatte
 esde:
   name: gbc
+retroachievementId: 6  # RetroAchievements console
 dats:
   - name: Nintendo - Game Boy Color
   - name: Nintendo - Game Boy Color (Aftermarket)
