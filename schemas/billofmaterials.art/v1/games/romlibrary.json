@@ -55,6 +55,10 @@
       "type": "string",
       "description": "Absolute path of libretro's System.dat (core games roms systemdat_refresh downloads it): the BIOS files link and retroarch install in _retroarch._common/system, under libretro's names"
     },
+    "achievementsDir": {
+      "type": "string",
+      "description": "Absolute path of the folder of RetroAchievements' games with achievements, one <console>.json each (core games roms achievements_refresh): link prefers them (preferAchievements)"
+    },
     "outputRoot": {
       "type": "string",
       "description": "Absolute folder where the library is built"
@@ -271,6 +275,10 @@
         "enabled": {
           "type": "boolean",
           "description": "False freezes it: never synced, never pruned"
+        },
+        "preferAchievements": {
+          "type": "boolean",
+          "description": "Prefer the games RetroAchievements has achievements for (romsets with retroachievementId), ahead of language and region"
         },
         "igirArgs": {
           "type": "array",

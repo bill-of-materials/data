@@ -76,6 +76,18 @@
         }
       ]
     },
+    "retroachievementId": {
+      "description": "RetroAchievements console id (core games roms achievements_refresh); missing or null: no preference for achievements",
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "integer",
+          "minimum": 1
+        }
+      ]
+    },
     "dats": {
       "type": "array",
       "minItems": 1,

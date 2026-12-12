@@ -13,6 +13,9 @@ sourceRoot: /media/core/games/roms.incoming/No-Intro
 outputRoot: /media/core/games/roms.lib
 # libretro's list of BIOS files (core games roms systemdat_refresh): installed in _retroarch._common/system
 systemDat: /media/core/games/roms.incoming/libretro - System.dat
+# RetroAchievements' games with achievements, one <console>.json each (core games roms achievements_refresh):
+# link prefers them (preferAchievements) in the romsets with a retroachievementId
+achievementsDir: /media/core/games/roms.incoming/retroachievements
 # the machines playing from the library, and their apps cgr writes files for:
 # apps.libretro: RetroArch gets _retroarch.<host>/ in outputRoot (playlists with its own paths, paths.cfg to
 #   #include, README, cores); binPath: its executable (a command name on linux, or an absolute path)
@@ -64,3 +67,4 @@ defaults:
   onlyRetail: false
   bios: true
   enabled: true
+  preferAchievements: true
