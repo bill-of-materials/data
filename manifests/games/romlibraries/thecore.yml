@@ -13,31 +13,46 @@ sourceRoot: /media/core/games/roms.incoming/No-Intro
 outputRoot: /media/core/games/roms.lib
 # libretro's list of BIOS files (core games roms systemdat_refresh): installed in _retroarch._common/system
 systemDat: /media/core/games/roms.incoming/libretro - System.dat
-# the RetroArch installs playing from the library: each one gets _retroarch.<host>/ in outputRoot
-# (playlists with its own paths, paths.cfg to #include, README); _retroarch._common/ is shared
+# the machines playing from the library, and their apps cgr writes files for:
+# apps.libretro: RetroArch gets _retroarch.<host>/ in outputRoot (playlists with its own paths, paths.cfg to
+#   #include, README, cores); binPath: its executable (a command name on linux, or an absolute path)
+# apps.esde: ES-DE gets _esde.<host>/ (core games roms esde settings); needs apps.libretro
+# _retroarch._common/ and _esde._common/ are shared; no apps: nothing written for the client, nothing deleted
 # arch: the CPU (uname -m), the cores core games roms retroarch cores downloads to _retroarch.<host>/cores
 # (folders.cores: an install's own cores folder instead, left to it)
-retroarch:
+clients:
   thecore:
     platform: linux
     arch: x86_64
     folders:
       root: /media/core/games/roms.lib
+    apps:
+      libretro:
+        binPath: retroarch
   equinox:
     platform: linux
     arch: aarch64
     folders:
       root: /media/core/games/roms.lib
+    apps:
+      libretro:
+        binPath: retroarch
   noctambulis:
     platform: linux
     arch: aarch64
     folders:
       root: /media/core/games/roms.lib
+    apps:
+      libretro:
+        binPath: retroarch
   aby7:
     platform: windows
     arch: x86_64
     folders:
       root: 'G:\roms.lib'
+    apps:
+      libretro:
+        binPath: 'C:\tools\RetroArch-Win64\retroarch.exe'
 defaults:
   mode: hardlink
   preferRegion: [FRA, EUR, WORLD, USA]

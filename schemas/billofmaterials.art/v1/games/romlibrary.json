@@ -10,7 +10,7 @@
     "datpack",
     "sourceRoot",
     "outputRoot",
-    "retroarch",
+    "clients",
     "defaults"
   ],
   "properties": {
@@ -59,10 +59,10 @@
       "type": "string",
       "description": "Absolute folder where the library is built"
     },
-    "retroarch": {
+    "clients": {
       "type": "object",
       "minProperties": 1,
-      "description": "The RetroArch installs using the library, by host name: core games roms writes each one's folder _retroarch.<host>/ in outputRoot",
+      "description": "The machines playing from the library, by host name: core games roms writes the folders of their apps in outputRoot (_retroarch.<host>/, _esde.<host>/)",
       "propertyNames": {
         "pattern": "^[a-z0-9][a-z0-9-]*$"
       },
@@ -105,6 +105,48 @@
               "cores": {
                 "type": "string",
                 "description": "Override: the install's own folder of libretro cores (absolute path of its platform), which its playlists and paths.cfg then name and core games roms retroarch cores leaves alone; by default the cores are downloaded to _retroarch.<host>/cores of outputRoot"
+              }
+            }
+          },
+          "apps": {
+            "type": "object",
+            "additionalProperties": false,
+            "description": "The apps of this client cgr writes files for; none: nothing is written for it, and nothing deleted",
+            "properties": {
+              "libretro": {
+                "type": "object",
+                "required": [
+                  "binPath"
+                ],
+                "additionalProperties": false,
+                "description": "RetroArch: playlists, paths.cfg, cores and README in _retroarch.<host>/",
+                "properties": {
+                  "binPath": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "RetroArch's executable: a command name or an absolute path of the client's platform"
+                  },
+                  "configPath": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "retroarch.cfg passed with -c when ES-DE starts RetroArch (absolute path of the client's platform); default: RetroArch's own"
+                  }
+                }
+              },
+              "esde": {
+                "type": "object",
+                "required": [
+                  "binPath"
+                ],
+                "additionalProperties": false,
+                "description": "ES-DE: its files in _esde.<host>/ (needs libretro: ES-DE starts the games with it)",
+                "properties": {
+                  "binPath": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "ES-DE's executable: a command name or an absolute path of the client's platform (the README's launch command)"
+                  }
+                }
               }
             }
           }
