@@ -53,6 +53,7 @@ clients:
     apps:
       libretro:
         binPath: 'C:\tools\RetroArch-Win64\retroarch.exe'
+        configPath: 'G:\roms.lib\_retroarch.aby7\retroarch.cfg'
       esde:
         binPath: 'C:\tools\ES-DE\ES-DE.exe'
 defaults:
