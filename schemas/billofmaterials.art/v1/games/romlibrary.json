@@ -59,6 +59,17 @@
       "type": "string",
       "description": "Absolute path of the folder of RetroAchievements' games with achievements, one <console>.json each (core games roms achievements_refresh): link prefers them (preferAchievements)"
     },
+    "coreInfoDir": {
+      "type": "string",
+      "description": "Absolute path of the folder of libretro's core infos (core games roms coreinfo_refresh): the firmware each core reads, installed in _retroarch._common/system"
+    },
+    "biosSources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Absolute folders (globs) BIOS dumps are looked for in, besides the DATs' own: Redump BIOS Images, MAME bios-devices..."
+    },
     "outputRoot": {
       "type": "string",
       "description": "Absolute folder where the library is built"

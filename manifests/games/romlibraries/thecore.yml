@@ -16,6 +16,13 @@ systemDat: /media/core/games/roms.incoming/libretro - System.dat
 # RetroAchievements' games with achievements, one <console>.json each (core games roms achievements_refresh):
 # link prefers them (preferAchievements) in the romsets with a retroachievementId
 achievementsDir: /media/core/games/roms.incoming/retroachievements
+# libretro's core infos (core games roms coreinfo_refresh): the firmware each core reads
+coreInfoDir: /media/core/games/roms.incoming/libretro - core info
+# the folders BIOS dumps are looked for in, besides the DATs' own (globs, like datpack)
+biosSources:
+  - /media/core/games/roms.incoming/Redump/*BIOS Images*
+  - /media/core/games/roms.incoming/MAME/*bios-devices*
+  - /media/core/games/roms.incoming/TOSEC/*/Firmware
 # the machines playing from the library, and their apps cgr writes files for:
 # apps.libretro: RetroArch gets _retroarch.<host>/ in outputRoot (playlists with its own paths, paths.cfg to
 #   #include, README, cores); binPath: its executable (a command name on linux, or an absolute path)
