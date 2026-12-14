@@ -6,5 +6,7 @@ libretro:
   name: Nintendo - Nintendo 64DD
 esde:
   name: n64dd
+# every 64DD disk is Japan-only, as is the IPL BIOS mupen64plus_next needs (64DD_IPL.bin)
+filterLanguage: [EN, FR, JA]
 dats:
   - name: Nintendo - Nintendo 64DD

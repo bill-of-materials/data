@@ -11,6 +11,7 @@ enabled: true
 dats:
   # WiiWare, Virtual Console and channels as installable .wad, which Dolphin opens
   - name: Unofficial - Nintendo - Wii (Digital) (Deprecated) (WAD)
+    enabled: false
     sources:
       - Nintendo - Wii (Digital) (WAD)
   # encrypted shop downloads without tickets: no file RetroArch can launch

@@ -7,7 +7,7 @@ libretro:
   core: mgba
 esde:
   name: gba
-retroachievementId: 5  # RetroAchievements console
+retroachievementId: 5 # RetroAchievements console
 dats:
   - name: Nintendo - Game Boy Advance
   - name: Nintendo - Game Boy Advance (Aftermarket)
@@ -16,4 +16,6 @@ dats:
   - name: Nintendo - Game Boy Advance (Private)
     enabled: false
   - name: Nintendo - Game Boy Advance (Video)
+    enabled: false
   - name: Nintendo - Game Boy Advance (Video) (Aftermarket)
+    enabled: false
