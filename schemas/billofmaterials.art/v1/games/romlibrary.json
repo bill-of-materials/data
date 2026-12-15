@@ -73,6 +73,10 @@
       "type": "string",
       "description": "Absolute path of the folder Redump's DAT zips are downloaded to (core games roms refs update --limit redump), one zip per system; a datpack entry reads them"
     },
+    "biosDir": {
+      "type": "string",
+      "description": "Absolute path of the BIOS store, laid out under the paths cores read; library link hardlinks from it into _retroarch._common/system, and extracts there the dumps it finds in archives"
+    },
     "redumpExclude": {
       "type": "array",
       "uniqueItems": true,
