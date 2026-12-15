@@ -8,3 +8,5 @@ enabled: false
 dats:
   - name: Microsoft - Xbox 360 (Digital)
     enabled: false
+  - name: Microsoft - Xbox 360
+    enabled: false

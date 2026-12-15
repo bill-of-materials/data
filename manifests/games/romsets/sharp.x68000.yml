@@ -8,3 +8,5 @@ enabled: false
 dats:
   - name: Sharp - X68000 (Flux)
     enabled: false
+  - name: Sharp - X68000
+    enabled: false

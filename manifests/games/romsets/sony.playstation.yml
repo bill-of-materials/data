@@ -8,3 +8,5 @@ enabled: false
 dats:
   - name: Sony - PlayStation (PS one Classics) (PSN)
     enabled: false
+  - name: Sony - PlayStation
+    enabled: false
