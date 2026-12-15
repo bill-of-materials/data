@@ -13,6 +13,9 @@ datpack:
   # unofficial DATs of no-intro.org, one zip per DAT (dated by its version stamp): the newest of each
   - glob: /media/core/games/roms.incoming/DATs/No-Intro/Unofficial - *.zip
     sources: No-Intro
+  # Redump's DATs, downloaded by refs update (redumpDatDir): one zip per system, their games in Redump/
+  - glob: /media/core/games/roms.incoming/DATs/Redump/*.zip
+    sources: Redump
 sourceRoot: /media/core/games/roms.incoming
 outputRoot: /media/core/games/roms.lib
 # libretro's list of BIOS files (core games roms systemdat_refresh): installed in _retroarch._common/system
@@ -22,6 +25,8 @@ systemDat: /media/core/games/roms.incoming/DATs/libretro - System.dat
 achievementsDir: /media/core/games/roms.incoming/retroachievements
 # libretro's core infos (core games roms coreinfo_refresh): the firmware each core reads
 coreInfoDir: /media/core/games/roms.incoming/libretro - core info
+# Redump's DATs (core games roms refs update --limit redump): one zip per system, read by the datpack entry above
+redumpDatDir: /media/core/games/roms.incoming/DATs/Redump
 # the folders BIOS dumps are looked for in, besides the DATs' own (globs, like datpack)
 biosSources:
   - /media/core/games/roms.incoming/Redump/*BIOS Images*

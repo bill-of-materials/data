@@ -69,6 +69,19 @@
       "type": "string",
       "description": "Absolute path of the folder of libretro's core infos (core games roms coreinfo_refresh): the firmware each core reads, installed in _retroarch._common/system"
     },
+    "redumpDatDir": {
+      "type": "string",
+      "description": "Absolute path of the folder Redump's DAT zips are downloaded to (core games roms refs update --limit redump), one zip per system; a datpack entry reads them"
+    },
+    "redumpExclude": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Codes of the Redump DATs refs update leaves out (the <code> of redump.org/datfile/<code>/, e.g. psx-bios)"
+    },
     "biosSources": {
       "type": "array",
       "items": {
