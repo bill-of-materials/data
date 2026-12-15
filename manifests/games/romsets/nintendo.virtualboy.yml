@@ -11,3 +11,5 @@ retroachievementId: 28  # RetroAchievements console
 dats:
   - name: Nintendo - Virtual Boy
   - name: Nintendo - Virtual Boy (Aftermarket)
+  - name: Nintendo - Virtual Boy (Private)
+    enabled: false

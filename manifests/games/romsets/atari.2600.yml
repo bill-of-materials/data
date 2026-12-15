@@ -10,10 +10,6 @@ esde:
 retroachievementId: 25  # RetroAchievements console
 dats:
   - name: Atari - Atari 2600
-    sources:
-      - Atari - 2600
   - name: Atari - 2600 (Private)
     enabled: false
   - name: Atari - Atari 2600 (Aftermarket)
-    sources:
-      - Atari - 2600 (Aftermarket)
