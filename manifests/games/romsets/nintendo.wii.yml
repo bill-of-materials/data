@@ -19,3 +19,5 @@ dats:
     enabled: false
   - name: Nintendo - Wii (Starlight Fun Center)
     enabled: false
+  - name: Nintendo - Wii
+    enabled: false
