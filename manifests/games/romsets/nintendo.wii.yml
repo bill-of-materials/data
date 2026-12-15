@@ -13,7 +13,7 @@ dats:
   - name: Unofficial - Nintendo - Wii (Digital) (Deprecated) (WAD)
     enabled: false
     sources:
-      - Nintendo - Wii (Digital) (WAD)
+      - No-Intro/Nintendo - Wii (Digital) (WAD)
   # encrypted shop downloads without tickets: no file RetroArch can launch
   - name: Nintendo - Wii (Digital) (CDN)
     enabled: false

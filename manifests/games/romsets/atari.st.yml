@@ -10,7 +10,7 @@ esde:
 dats:
   - name: Atari - Atari ST
     sources:
-      - Atari - ST
+      - No-Intro/Atari - ST
   - name: Atari - Atari ST (Flux)
     sources:
-      - Atari - ST (Flux)
+      - No-Intro/Atari - ST (Flux)

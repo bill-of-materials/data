@@ -2,14 +2,18 @@
 apiVersion: billofmaterials.art/v1
 kind: games/romlibrary
 description: RetroArch library of thecore, built from the seeded fullsets
+# each entry: a glob of DAT zips, and the folder of sourceRoot holding the games of their DATs (one subfolder per DAT)
 datpack:
   # parent/clone DATs first (No-Intro's grouping of regional versions, for --single),
   # then the standard pack for the DATs it lacks (Aftermarket)
-  - /media/core/games/roms.incoming/DATs/No-Intro/No-Intro Love Pack (PC) (*).zip
-  - /media/core/games/roms.incoming/DATs/No-Intro/No-Intro Love Pack (DAT) (*).zip
+  - glob: /media/core/games/roms.incoming/DATs/No-Intro/No-Intro Love Pack (PC) (*).zip
+    sources: No-Intro
+  - glob: /media/core/games/roms.incoming/DATs/No-Intro/No-Intro Love Pack (DAT) (*).zip
+    sources: No-Intro
   # unofficial DATs of no-intro.org, one zip per DAT (dated by its version stamp): the newest of each
-  - /media/core/games/roms.incoming/DATs/No-Intro/Unofficial - *.zip
-sourceRoot: /media/core/games/roms.incoming/No-Intro
+  - glob: /media/core/games/roms.incoming/DATs/No-Intro/Unofficial - *.zip
+    sources: No-Intro
+sourceRoot: /media/core/games/roms.incoming
 outputRoot: /media/core/games/roms.lib
 # libretro's list of BIOS files (core games roms systemdat_refresh): installed in _retroarch._common/system
 systemDat: /media/core/games/roms.incoming/DATs/libretro - System.dat

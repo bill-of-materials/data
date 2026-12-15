@@ -15,12 +15,12 @@ dats:
     enabled: false
   - name: Atari - Atari 7800 (A78) (Aftermarket)
     sources:
-      - Atari - 7800 (A78) (Aftermarket)
+      - No-Intro/Atari - 7800 (A78) (Aftermarket)
   - name: Atari - Atari 7800 (BIN)
     sources:
-      - Atari - 7800 (BIN)
+      - No-Intro/Atari - 7800 (BIN)
     enabled: false
   - name: Atari - Atari 7800 (BIN) (Aftermarket)
     sources:
-      - Atari - 7800 (BIN) (Aftermarket)
+      - No-Intro/Atari - 7800 (BIN) (Aftermarket)
     enabled: false
