@@ -7,7 +7,7 @@ libretro:
   core: dolphin
 esde:
   name: wii
-enabled: true
+enabled: false
 dats:
   # WiiWare, Virtual Console and channels as installable .wad, which Dolphin opens
   - name: Unofficial - Nintendo - Wii (Digital) (Deprecated) (WAD)
