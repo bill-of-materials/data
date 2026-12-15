@@ -27,7 +27,10 @@ achievementsDir: /media/core/games/roms.incoming/retroachievements
 coreInfoDir: /media/core/games/roms.incoming/libretro - core info
 # Redump's DATs (core games roms refs update --limit redump): one zip per system, read by the datpack entry above
 redumpDatDir: /media/core/games/roms.incoming/DATs/Redump
-# the folders BIOS dumps are looked for in, besides the DATs' own (globs, like datpack)
+# the BIOS store: library link hardlinks its files into _retroarch._common/system (same disk as outputRoot);
+# put the files no set holds here by hand, under the names cores read (dc/dc_boot.bin)
+biosDir: /media/core/games/roms.incoming/BIOS
+# archives BIOS files are extracted from into biosDir, besides the DATs' own folders (globs, like datpack)
 biosSources:
   - /media/core/games/roms.incoming/Redump/*BIOS Images*
   - /media/core/games/roms.incoming/MAME/*bios-devices*
