@@ -5,14 +5,14 @@ description: RetroArch library of thecore, built from the seeded fullsets
 datpack:
   # parent/clone DATs first (No-Intro's grouping of regional versions, for --single),
   # then the standard pack for the DATs it lacks (Aftermarket)
-  - /media/core/games/roms.incoming/No-Intro Love Pack (PC) (*).zip
-  - /media/core/games/roms.incoming/No-Intro Love Pack (DAT) (*).zip
+  - /media/core/games/roms.incoming/DATs/No-Intro/No-Intro Love Pack (PC) (*).zip
+  - /media/core/games/roms.incoming/DATs/No-Intro/No-Intro Love Pack (DAT) (*).zip
   # unofficial DATs of no-intro.org, one zip per DAT (dated by its version stamp): the newest of each
-  - /media/core/games/roms.incoming/Unofficial - *.zip
+  - /media/core/games/roms.incoming/DATs/No-Intro/Unofficial - *.zip
 sourceRoot: /media/core/games/roms.incoming/No-Intro
 outputRoot: /media/core/games/roms.lib
 # libretro's list of BIOS files (core games roms systemdat_refresh): installed in _retroarch._common/system
-systemDat: /media/core/games/roms.incoming/libretro - System.dat
+systemDat: /media/core/games/roms.incoming/DATs/libretro - System.dat
 # RetroAchievements' games with achievements, one <console>.json each (core games roms achievements_refresh):
 # link prefers them (preferAchievements) in the romsets with a retroachievementId
 achievementsDir: /media/core/games/roms.incoming/retroachievements
