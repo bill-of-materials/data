@@ -13,31 +13,31 @@ dats:
     enabled: false
   - name: Atari - Atari Jaguar (ABS) (Aftermarket)
     sources:
-      - Atari - Jaguar (ABS) (Aftermarket)
+      - No-Intro/Atari - Jaguar (ABS) (Aftermarket)
     enabled: false
   - name: Atari - Atari Jaguar (COF)
     enabled: false
   - name: Atari - Atari Jaguar (COF) (Aftermarket)
     sources:
-      - Atari - Jaguar (COF) (Aftermarket)
+      - No-Intro/Atari - Jaguar (COF) (Aftermarket)
     enabled: false
   - name: Atari - Atari Jaguar (J64)
     sources:
-      - Atari - Jaguar (J64)
+      - No-Intro/Atari - Jaguar (J64)
   - name: Atari - Atari Jaguar (J64) (Aftermarket)
     sources:
-      - Atari - Jaguar (J64) (Aftermarket)
+      - No-Intro/Atari - Jaguar (J64) (Aftermarket)
   - name: Atari - Atari Jaguar (JAG)
     enabled: false
   - name: Atari - Atari Jaguar (JAG) (Aftermarket)
     sources:
-      - Atari - Jaguar (JAG) (Aftermarket)
+      - No-Intro/Atari - Jaguar (JAG) (Aftermarket)
     enabled: false
   - name: Atari - Atari Jaguar (ROM)
     sources:
-      - Atari - Jaguar (ROM)
+      - No-Intro/Atari - Jaguar (ROM)
     enabled: false
   - name: Atari - Atari Jaguar (ROM) (Aftermarket)
     sources:
-      - Atari - Jaguar (ROM) (Aftermarket)
+      - No-Intro/Atari - Jaguar (ROM) (Aftermarket)
     enabled: false

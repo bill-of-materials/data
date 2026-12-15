@@ -29,23 +29,29 @@
       "description": "Free text about the library"
     },
     "datpack": {
-      "description": "Glob of the DAT pack zip, or globs of several packs; each glob gives the newest pack of each kind it matches (the name without its (YYYY-MM-DD) or (YYYYMMDD-HHMMSS) date: one Love Pack, or one zip per DAT), parent/clone packs first, and a DAT is read from the first pack that holds it",
-      "oneOf": [
-        {
-          "type": "string",
-          "description": "Glob of the DAT pack zip"
-        },
-        {
-          "type": "array",
-          "minItems": 1,
-          "uniqueItems": true,
-          "items": {
+      "description": "The DAT packs, entries in order of preference (a parent/clone pack first): each entry is the glob of DAT zips and the folder, relative to sourceRoot, holding the games of their DATs (one subfolder per DAT); each glob gives the newest pack of each kind it matches (the name without its date: one Love Pack, or one zip per DAT), a DAT is read from the first pack that holds it and its games from the first folder that has it",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "glob",
+          "sources"
+        ],
+        "properties": {
+          "glob": {
             "type": "string",
-            "description": "Glob of a DAT pack zip"
+            "minLength": 1,
+            "description": "Absolute glob of the DAT zips"
           },
-          "description": "Globs of the DAT pack zips, in order of preference (a parent/clone pack first)"
+          "sources": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Folder, relative to sourceRoot, holding the games of the DATs of these zips, one subfolder per DAT"
+          }
         }
-      ]
+      }
     },
     "sourceRoot": {
       "type": "string",

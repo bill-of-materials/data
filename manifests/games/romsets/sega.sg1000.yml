@@ -11,7 +11,7 @@ retroachievementId: 33  # RetroAchievements console
 dats:
   - name: Sega - SG-1000 - SC-3000
     sources:
-      - Sega - SG-1000
+      - No-Intro/Sega - SG-1000
   - name: Sega - SG-1000 - SC-3000 (Aftermarket)
     sources:
-      - Sega - SG-1000 (Aftermarket)
+      - No-Intro/Sega - SG-1000 (Aftermarket)
