@@ -84,7 +84,7 @@
         "type": "string",
         "minLength": 1
       },
-      "description": "Codes of the Redump DATs refs update leaves out (the <code> of redump.org/datfile/<code>/, e.g. psx-bios)"
+      "description": "Redump DATs refs update leaves out, by DAT name without game count and date, ' - Datfile' optional (e.g. Sony - PlayStation 3, Sony - PlayStation - BIOS Datfile)"
     },
     "biosSources": {
       "type": "array",
