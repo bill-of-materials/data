@@ -22,7 +22,7 @@ outputRoot: /media/core/games/roms.lib
 systemDat: /media/core/games/roms.incoming/DATs/libretro - System.dat
 # RetroAchievements' games with achievements, one <console>.json each (core games roms achievements_refresh):
 # link prefers them (preferAchievements) in the romsets with a retroachievementId
-achievementsDir: /media/core/games/roms.incoming/retroachievements
+achievementsDir: /media/core/games/roms.incoming/DATs/retroachievements
 # libretro's core infos (core games roms coreinfo_refresh): the firmware each core reads
 coreInfoDir: /media/core/games/roms.incoming/libretro - core info
 # Redump's DATs (core games roms refs update --limit redump): one zip per system, read by the datpack entry above
