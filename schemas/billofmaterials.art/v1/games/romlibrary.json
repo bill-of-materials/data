@@ -267,9 +267,10 @@
           "enum": [
             "hardlink",
             "symlink",
-            "copy"
+            "copy",
+            "convert_chd"
           ],
-          "description": "How files reach the library: hardlink or symlink (igir link) or copy"
+          "description": "How files reach the library: hardlink or symlink (igir link) or copy; convert_chd: hardlinks into .cache/chd/, then one .chd per game (chdman)"
         },
         "preferRegion": {
           "type": "array",
