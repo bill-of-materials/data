@@ -8,5 +8,6 @@ libretro:
 esde:
   name: dreamcast
 retroachievementId: 40  # RetroAchievements console
+mode: convert_chd
 dats:
   - name: Sega - Dreamcast
