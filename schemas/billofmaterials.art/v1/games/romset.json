@@ -88,6 +88,13 @@
         }
       ]
     },
+    "arcade": {
+      "enum": [
+        "fbneo",
+        "mame"
+      ],
+      "description": "An arcade romset built from the MAME merged set (romlibrary arcade): fbneo takes the games FBNeo runs, mame the rest (every family when the library has no fbneo romset). It has exactly one DAT, whose name is free (it names the subfolder and the generated DAT's header); mode is hardlink or symlink; preferRegion is read, preferLanguage, filterLanguage, onlyRetail, preferAchievements and igirArgs are ignored. A library has at most one romset per value"
+    },
     "dats": {
       "type": "array",
       "minItems": 1,

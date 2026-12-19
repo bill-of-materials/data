@@ -93,6 +93,55 @@
       },
       "description": "Absolute folders (globs) BIOS dumps are looked for in, besides the DATs' own: Redump BIOS Images, MAME bios-devices..."
     },
+    "arcade": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mameDats",
+        "catverDir",
+        "fbneoDatDir",
+        "sources",
+        "devices"
+      ],
+      "description": "Where the arcade romsets (romset arcade: fbneo | mame) read the MAME merged set and its DATs from; core games roms library link picks one game per arcade family",
+      "properties": {
+        "mameDats": {
+          "type": "string",
+          "description": "Absolute glob of the MAME_Dats_<v>.7z archives (progettosnaps); the newest by its number is read, its DATs/MAME <v> (arcade).dat"
+        },
+        "catverDir": {
+          "type": "string",
+          "description": "Absolute path of the folder holding pS_CatVer_<v>.zip (core games roms refs update --limit arcade): the category of each machine"
+        },
+        "fbneoDatDir": {
+          "type": "string",
+          "description": "Absolute path of the folder holding FBNeo's arcade DAT (core games roms refs update --limit arcade): the games FBNeo runs"
+        },
+        "sources": {
+          "type": "string",
+          "description": "Glob, relative to sourceRoot, of the MAME merged ROM set folders (MAME/MAME * ROMs (merged)); when several match, the one with the highest version number in its name"
+        },
+        "devices": {
+          "type": "string",
+          "description": "Glob, relative to sourceRoot, of the MAME BIOS and device zips folders (MAME/MAME * ROMs (bios-devices)) the picked games need; the highest version number when several match"
+        },
+        "excludeCategories": {
+          "type": "array",
+          "uniqueItems": true,
+          "default": [],
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "catver categories left out: \"Main\" leaves out all its subcategories, \"Main / Sub\" only that one (Slot Machine, Electromechanical, Quiz, Tabletop / Mahjong...)"
+        },
+        "excludeMature": {
+          "type": "boolean",
+          "default": false,
+          "description": "Leave out the machines catver marks * Mature *"
+        }
+      }
+    },
     "outputRoot": {
       "type": "string",
       "description": "Absolute folder where the library is built"
