@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../schemas/billofmaterials.art/v1/games/romset.json
+apiVersion: billofmaterials.art/v1
+kind: games/romset
+library: thecore
+libretro:
+  name: MAME
+  core: mame
+esde:
+  name: mame
+retroachievementId: 27  # RetroAchievements console: Arcade
+arcade: mame
+dats:
+  - name: MAME - Arcade

@@ -30,6 +30,17 @@ redumpDatDir: /media/core/games/roms.incoming/DATs/Redump
 # the BIOS store: library link hardlinks its files into _retroarch._common/system (same disk as outputRoot);
 # put the files no set holds here by hand, under the names cores read (dc/dc_boot.bin)
 biosDir: /media/core/games/roms.incoming/BIOS
+# arcade (romsets arcade.fbneo, arcade.mame): one game per family from the MAME merged set, chosen by cgr
+arcade:
+  mameDats: /media/core/games/roms.incoming/DATs/MAME/MAME_Dats_*.7z   # newest by its number; read: MAME <v> (arcade).dat
+  catverDir: /media/core/games/roms.incoming/DATs/MAME                 # pS_CatVer_<v>.zip, by refs update --limit arcade
+  fbneoDatDir: /media/core/games/roms.incoming/DATs/FBNeo              # FBNeo's arcade DAT, by refs update --limit arcade
+  sources: MAME/MAME * ROMs (merged)          # newest version, relative to sourceRoot
+  devices: MAME/MAME * ROMs (bios-devices)    # BIOS and device zips the picks need
+  # catver categories left out: "Main" leaves out all its subcategories, "Main / Sub" only that one
+  excludeCategories: [Slot Machine, Electromechanical, Gambling, Medal Game, Redemption Game, Tabletop / Mahjong,
+                      Tabletop / Hanafuda, Quiz, System, Computer, Game Console, Handheld, Utilities, Calculator]
+  excludeMature: true
 # archives BIOS files are extracted from into biosDir, besides the DATs' own folders (globs, like datpack)
 biosSources:
   - /media/core/games/roms.incoming/Redump/*BIOS Images*

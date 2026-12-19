@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../schemas/billofmaterials.art/v1/games/romset.json
+apiVersion: billofmaterials.art/v1
+kind: games/romset
+library: thecore
+libretro:
+  name: FBNeo - Arcade Games
+  core: fbneo
+esde:
+  name: fbneo
+retroachievementId: 27  # RetroAchievements console: Arcade
+arcade: fbneo
+dats:
+  - name: FinalBurn Neo - Arcade Games
