@@ -11,8 +11,11 @@ dats:
   - name: Nintendo - Family Computer Disk System (FDS)
     # the original BIOS (disksys.rom of libretro's System.dat) over its re-releases: by region, --single picks
     # the World Game & Watch one, which cores do not take
-    igirArgs: ["--prefer-game-regex", '/^\[BIOS\] Family Computer Disk System \(Japan\) \(En\) \(Rev 1\)$/',
-               "--filter-regex-exclude", '/(^|[^0-9])[0-9]+(\+[0-9]+)?[- ](in|games in|hap in)[- ](1|one)\b|\b[0-9]+ game pack!|\b(double|combo|twin|triple) pack\b|\(compilation\)/i']
+    igirArgs:
+      - "--prefer-game-regex"
+      - '/^\[BIOS\] Family Computer Disk System \(Japan\) \(En\) \(Rev 1\)$/'
+      - "--filter-regex-exclude"
+      - '/(^|[^0-9])[0-9]+(\+[0-9]+)?[- ](in|games in|hap in)[- ](1|one)\b|\b[0-9]+ game pack!|\b(double|combo|twin|triple) pack\b|\(compilation\)/i'
   - name: Nintendo - Family Computer Disk System (FDS) (Aftermarket)
     enabled: false
   - name: Nintendo - Family Computer Disk System (QD)
