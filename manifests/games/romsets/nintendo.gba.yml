@@ -13,6 +13,10 @@ dats:
   - name: Nintendo - Game Boy Advance (Aftermarket)
   - name: Nintendo - Game Boy Advance (Multiboot)
   - name: Nintendo - Game Boy Advance (Play-Yan)
+    filterLanguage:
+      - EN
+      - FR
+      - JA # Japanese only: the library's [EN, FR] would leave none
   - name: Nintendo - Game Boy Advance (Private)
     enabled: false
   - name: Nintendo - Game Boy Advance (Video)

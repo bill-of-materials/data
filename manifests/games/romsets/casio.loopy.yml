@@ -4,6 +4,10 @@ kind: games/romset
 library: thecore
 libretro:
   name: Casio - Loopy
+filterLanguage:
+  - EN
+  - FR
+  - JA # its games are all Japanese: the library's [EN, FR] would leave none
 dats:
   - name: Casio - Loopy (BigEndian)
   - name: Casio - Loopy (LittleEndian)

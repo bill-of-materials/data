@@ -6,5 +6,9 @@ libretro:
   name: Casio - PV-1000
 esde:
   name: pv1000
+filterLanguage:
+  - EN
+  - FR
+  - JA # its games are all Japanese: the library's [EN, FR] would leave none
 dats:
   - name: Casio - PV-1000

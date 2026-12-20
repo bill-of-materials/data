@@ -6,5 +6,9 @@ libretro:
   name: Funtech - Super Acan
 esde:
   name: supracan
+filterLanguage:
+  - EN
+  - FR
+  - ZH # its games are Taiwanese: the library's [EN, FR] would leave none
 dats:
   - name: Funtech - Super Acan

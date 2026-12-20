@@ -10,4 +10,8 @@ esde:
 dats:
   - name: Commodore - Amiga
   - name: Commodore - Amiga (Bitstream)
+    filterLanguage:
+      - EN
+      - FR
+      - SV # Swedish only: the library's [EN, FR] would leave none
   - name: Commodore - Amiga (Flux)
